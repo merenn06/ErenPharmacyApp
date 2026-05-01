@@ -1,0 +1,14 @@
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\bin\Debug\ErenPharmacy.exe.config
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\bin\Debug\ErenPharmacy.exe
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\bin\Debug\ErenPharmacy.pdb
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.csproj.AssemblyReference.cache
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.csproj.SuggestedBindingRedirects.cache
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.Form1.resources
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.Properties.Resources.resources
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.csproj.GenerateResource.cache
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.csproj.CoreCompileInputs.cache
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.exe
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.pdb
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.FormMenu.resources
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.FormProducts.resources
+C:\Users\erens\Desktop\ErenPharmacy\ErenPharmacy\obj\Debug\ErenPharmacy.FormAddProduct.resources
